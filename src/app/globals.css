@@ -1,26 +1,51 @@
+
 @import "tailwindcss";
 
+/* Updated palette: softer off-white background to reduce glare */
 :root {
-  --background: #ffffff;
+  --background: #f8f7f5; /* warm neutral off-white */
+  --surface: #ffffff;    /* pure white for cards/forms */
   --foreground: #171717;
+  --border-subtle: #e4e1dc; /* subtle divider tone */
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
 
-@media (prefers-color-scheme: dark) {
+
+/* Disable dark-mode palette for now to keep a consistent off-white background */
+/* If you want dark mode later, we can enable and audit each section for contrast. */
+
+/* @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #f8f7f5; 
+    --surface: #ffffff;    
+    --foreground: #171717; 
+    --border-subtle: #e4e1dc;
   }
-}
+} */
 
-body {
+html, body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  /* Geist Sans provided via variable; fallback stack below */
+  font-family: var(--font-geist-sans), system-ui, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-playfair), serif;
+}
+
+/* Utility class to apply Playfair (display style) to arbitrary text */
+.font-display {
+  font-family: var(--font-playfair), serif;
+}
+
+/* Utility: apply surface white (e.g., for sections that should remain pure white) */
+.bg-surface {
+  background-color: var(--surface);
+}
+
+/* Optional subtle bottom border for fixed nav if desired */
+.nav-border-subtle {
+  box-shadow: 0 1px 0 0 var(--border-subtle);
 }

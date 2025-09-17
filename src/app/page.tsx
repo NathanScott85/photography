@@ -1,103 +1,44 @@
+"use client";
 import Image from "next/image";
+import NavBar from "./components/navbar";
+import woodsWithLake from "./components/img/woods-with-lake.jpg"; // This line is already correct
+import forestSkyView from "./components/img/forest-sky-view.jpg";
+import HeroSection from "./HeroSection";
+import AboutCard from "./AboutCard";
+import ServicesOverview from "./ServicesOverview";
+import TestimonialsSection from "./TestimonialsSection";
+import ContactSection from "./ContactSection";
+import Footer from "./Footer";
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
-        </div>
+    <>
+  <main className="bg-white text-gray-900 relative pt-24 min-h-screen">
+        <NavBar />
+        <HeroSection />
+        <AboutCard />
+        <section className="relative w-full h-[80vh] flex items-center justify-center overflow-hidden">
+          <Image src={woodsWithLake} alt="Gallery background" fill className="object-cover object-center z-0" />
+          <div className="absolute inset-0 bg-black/60 z-10" />
+          <div className="relative z-20 flex flex-col md:flex-row items-center justify-center w-full h-full">
+            <div className="flex-1 flex flex-col items-center md:items-start justify-center px-8 md:px-24">
+              <h2 className="text-3xl md:text-5xl font-semibold text-white mb-6 italic max-w-xl text-left">Photography that tells your story.</h2>
+              <div className="text-white text-lg mb-2">Jane Doe</div>
+              <div className="text-indigo-300 text-base font-semibold">— Photographer</div>
+            </div>
+            <div className="flex-1 flex items-center justify-center">
+              <div className="relative w-96 h-96 max-w-full max-h-[60vh] rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
+                <Image src={forestSkyView} alt="Gallery feature" fill className="object-cover" />
+                <div className="absolute inset-0 bg-black/40 z-10 pointer-events-none" />
+              </div>
+            </div>
+          </div>
+        </section>
+        <ServicesOverview />
+        <TestimonialsSection />
+        <ContactSection />
       </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+      <Footer />
+    </>
   );
 }
