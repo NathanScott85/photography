@@ -17,7 +17,7 @@ export default function HeroSection() {
       </div>
       <div className="relative mt-20 md:mt-0 md:w-1/2 flex justify-center">
         <div className="absolute -top-4 -left-10 w-64 h-80 bg-indigo-100 rounded-3xl rotate-8 hidden md:flex items-center justify-center">
-          <span className="text-indigo-700 text-lg font-bold px-4 text-center select-none">Capturing Life’s Best Moments</span>
+          <span className="text-indigo-500 text-lg font-bold px-4 text-center select-none">Capturing Life’s Best Moments</span>
         </div>
         <div className="relative z-10 shadow-2xl rounded-3xl overflow-hidden w-64 h-80">
           <Image src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=80" alt="Woman standing" fill className="object-cover" />

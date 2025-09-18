@@ -48,7 +48,7 @@ export default function AboutPage() {
         <section className="max-w-5xl mx-auto px-6 mt-16">
           <div className="grid md:grid-cols-2 gap-10">
             <div>
-              <h2 className="font-display text-3xl md:text-4xl font-semibold text-gray-900 mb-4">Approach & Philosophy</h2>
+              <h2 className="font-display text-3xl md:text-4xl font-semibold text-gray-900 mb-4">Approach & <span className="text-indigo-500">Philosophy</span></h2>
               <p className="text-gray-700 leading-relaxed mb-4">
                 My work focuses on honest moments—quiet gestures, bold laughter, and the spaces in between. I blend documentary
                 authenticity with editorial styling to create images that feel timeless yet alive.
@@ -69,7 +69,7 @@ export default function AboutPage() {
         </section>
 
         <section className="max-w-5xl mx-auto px-6 mt-16">
-          <h2 className="font-display text-3xl md:text-4xl font-semibold text-gray-900 mb-6">Why Work With Me</h2>
+          <h2 className="font-display text-3xl md:text-4xl font-semibold text-gray-900 mb-6">Why Work <span className="text-indigo-500">With Me</span></h2>
           <div className="grid md:grid-cols-3 gap-6">
             <div className="bg-surface rounded-2xl border border-[var(--border-subtle)] p-6 ring-1 ring-black/5 shadow-lg md:shadow-xl">
               <FiAperture className="w-8 h-8 text-indigo-600" />
@@ -113,7 +113,7 @@ export default function AboutPage() {
         </section>
 
         <section className="max-w-5xl mx-auto px-6 mt-16">
-          <h2 className="font-display text-3xl md:text-4xl font-semibold text-gray-900 mb-6">Behind the Lens</h2>
+          <h2 className="font-display text-3xl md:text-4xl font-semibold text-gray-900 mb-6">Behind the <span className="text-indigo-500">Lens</span></h2>
           <div className="grid md:grid-cols-3 gap-6">
             <div className="relative md:col-span-2 h-[280px] md:h-[380px] rounded-2xl overflow-hidden shadow border border-[var(--border-subtle)]">
               <Image src={commercialPhoto} alt="Studio light over set" fill className="object-cover" />
@@ -130,7 +130,7 @@ export default function AboutPage() {
         </section>
 
         <section className="max-w-5xl mx-auto px-6 mt-16">
-          <h2 className="font-display text-3xl md:text-4xl font-semibold text-gray-900 mb-6">The Process</h2>
+          <h2 className="font-display text-3xl md:text-4xl font-semibold text-gray-900 mb-6">The <span className="text-indigo-500">Process</span></h2>
           <div className="grid md:grid-cols-4 gap-6">
             {[{
               n: '01', t: 'Connect', d: 'Share your vision, date, and priorities so we can tailor the experience.'},
