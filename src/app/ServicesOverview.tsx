@@ -9,9 +9,8 @@ export default function ServicesOverview() {
   return (
     <section className="py-20 bg-indigo-50 w-full">
       <div className="max-w-7xl mx-auto px-4">
-        <h2 className="text-2xl md:text-3xl font-bold mb-12 text-center text-indigo-700">Photography Services</h2>
-  <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
-          {/* Wedding */}
+        <h2 className="text-2xl md:text-3xl font-bold mb-12 text-center text-gray-900">Photography <span className="text-indigo-500">Services</span></h2>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
           <div className="bg-white rounded-xl shadow flex flex-col overflow-hidden border border-indigo-100">
             <div className="w-full h-64 relative">
               <Image src={weddingOne} alt="Wedding" fill className="object-cover" />
@@ -22,7 +21,6 @@ export default function ServicesOverview() {
               <a href="#" className="text-indigo-600 font-semibold text-sm hover:underline mt-auto">LEARN MORE</a>
             </div>
           </div>
-          {/* Portraits */}
           <div className="bg-white rounded-xl shadow flex flex-col overflow-hidden border border-indigo-100">
             <div className="w-full h-64 relative">
               <Image src={portraitSolo} alt="Portraits" fill className="object-cover" />
@@ -33,8 +31,6 @@ export default function ServicesOverview() {
               <a href="#" className="text-indigo-600 font-semibold text-sm hover:underline mt-auto">LEARN MORE</a>
             </div>
           </div>
-          {/* Engagement & Couple */}
-          {/* Family Photography */}
           <div className="bg-white rounded-xl shadow flex flex-col overflow-hidden border border-indigo-100">
             <div className="w-full h-64 relative">
               <Image src={portraitFamily} alt="Family Photography" fill className="object-cover" />
@@ -45,7 +41,6 @@ export default function ServicesOverview() {
               <a href="#" className="text-indigo-600 font-semibold text-sm hover:underline mt-auto">LEARN MORE</a>
             </div>
           </div>
-          {/* Commercial Photography */}
           <div className="bg-white rounded-xl shadow flex flex-col overflow-hidden border border-indigo-100">
             <div className="w-full h-64 relative">
               <Image src={commercialPhotography} alt="Commercial Photography" fill className="object-cover" />
@@ -56,7 +51,6 @@ export default function ServicesOverview() {
               <a href="#" className="text-indigo-600 font-semibold text-sm hover:underline mt-auto">LEARN MORE</a>
             </div>
           </div>
-          {/* Product Photography */}
           <div className="bg-white rounded-xl shadow flex flex-col overflow-hidden border border-indigo-100">
             <div className="w-full h-64 relative">
               <Image src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=600&q=80" alt="Product Photography" fill className="object-cover" />

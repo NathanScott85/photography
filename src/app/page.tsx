@@ -13,7 +13,7 @@ import Footer from "./Footer";
 export default function Home() {
   return (
     <>
-  <main className="bg-white text-gray-900 relative pt-24 min-h-screen">
+  <main className="bg-white text-gray-900 relative pt-24 pb-0 min-h-screen">
         <NavBar />
         <HeroSection />
         <AboutCard />

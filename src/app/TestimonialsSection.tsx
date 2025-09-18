@@ -1,8 +1,12 @@
-export default function TestimonialsSection() {
+type Props = { showHeading?: boolean };
+
+export default function TestimonialsSection({ showHeading = true }: Props) {
   return (
     <section className="py-20 bg-white w-full">
       <div className="max-w-5xl mx-auto px-4">
-        <h2 className="text-2xl md:text-3xl font-bold mb-12 text-center text-indigo-700">Testimonials</h2>
+        {showHeading && (
+          <h2 className="text-2xl md:text-3xl font-bold mb-12 text-center text-gray-900">Testimonials</h2>
+        )}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
           <div className="bg-indigo-50 rounded-xl shadow p-8 flex flex-col items-center text-center border border-indigo-100">
             <p className="text-lg italic text-gray-700 mb-4">“Jane captured our wedding day perfectly. Every photo is filled with emotion and beauty. We couldn’t be happier!”</p>

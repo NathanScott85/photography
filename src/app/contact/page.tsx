@@ -13,9 +13,8 @@ export const metadata = {
 export default function ContactPage() {
     return (
         <>
-            <main className="bg-white text-gray-900 relative pt-24 pb-20 min-h-screen">
+            <main className="bg-white text-gray-900 relative pt-24 pb-0 min-h-screen">
                 <NavBar />
-                {/* Hero header with subtle photographic background */}
                 <section className="relative w-full mb-12">
                     <div className="absolute inset-0 overflow-hidden">
                         <Image
@@ -26,7 +25,6 @@ export default function ContactPage() {
                             className="object-cover object-center scale-105 brightness-[0.9]"
                             placeholder="blur"
                         />
-                        {/* Dual overlays: subtle dark tint + soft light gradient for contrast */}
                         <div className="absolute inset-0 bg-black/30 md:bg-black/25" />
                         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-white/70" />
                     </div>

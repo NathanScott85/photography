@@ -3,7 +3,6 @@ import Image from "next/image";
 export default function HeroSection() {
   return (
     <section className="relative flex flex-col md:flex-row items-center justify-between min-h-[60vh] px-4 md:px-16 py-16 bg-gradient-to-br from-white via-indigo-50 to-white overflow-hidden">
-      {/* Hero Text */}
       <div className="z-10 md:w-1/2 flex flex-col gap-6 md:gap-8 md:mr-8">
         <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight leading-tight">
           Jane Doe <span className="text-indigo-500">Photography</span>
@@ -16,7 +15,6 @@ export default function HeroSection() {
           <button className="px-6 py-2 bg-white text-indigo-500 rounded-full font-semibold shadow border border-indigo-500 transition hover:bg-indigo-500 hover:text-white">Contact</button>
         </div>
       </div>
-      {/* Hero Image (overlapping card) */}
       <div className="relative mt-20 md:mt-0 md:w-1/2 flex justify-center">
         <div className="absolute -top-4 -left-10 w-64 h-80 bg-indigo-100 rounded-3xl rotate-8 hidden md:flex items-center justify-center">
           <span className="text-indigo-700 text-lg font-bold px-4 text-center select-none">Capturing Life’s Best Moments</span>

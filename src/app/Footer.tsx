@@ -2,7 +2,7 @@ import { FaFacebookF, FaInstagram } from "react-icons/fa";
 
 export default function Footer() {
   return (
-    <footer className="bg-indigo-900 text-white py-8 w-full mt-12">
+    <footer className="bg-indigo-900 text-white py-8 w-full">
       <div className="max-w-5xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4">
         <div className="text-center md:text-left text-sm">
           &copy; {new Date().getFullYear()} Jane Doe Photography. All rights reserved.

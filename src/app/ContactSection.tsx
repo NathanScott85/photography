@@ -2,7 +2,7 @@ export default function ContactSection() {
   return (
     <section className="py-20 bg-white w-full">
       <div className="max-w-4xl mx-auto px-4">
-        <h2 className="text-2xl md:text-3xl font-bold mb-8 text-center text-indigo-700">Contact Us</h2>
+        <h2 className="text-2xl md:text-3xl font-bold mb-8 text-center text-gray-900">Contact <span className="text-indigo-500">Us</span></h2>
         <p className="text-center text-gray-500 mb-10">We are here to help you 7 days a week and respond within 48 hours.</p>
         <form className="bg-indigo-50 rounded-xl shadow p-8 md:p-12 flex flex-col gap-6 border border-indigo-100">
           <div className="flex flex-col md:flex-row gap-6">

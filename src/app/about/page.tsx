@@ -4,6 +4,7 @@ import Breadcrumb from "../components/breadcrumb";
 import AboutCard from "../AboutCard";
 import Image from "next/image";
 import Link from "next/link";
+import { FiAperture, FiSmile, FiShield, FiClock } from "react-icons/fi";
 import forestSkyView from "../components/img/forest-sky-view.jpg";
 import portraitSolo from "../components/img/portrait-solo.jpg";
 import weddingOne from "../components/img/wedding-one.jpg";
@@ -17,9 +18,8 @@ export const metadata = {
 export default function AboutPage() {
   return (
     <>
-      <main className="bg-white text-gray-900 relative pt-24 pb-20 min-h-screen">
+  <main className="bg-white text-gray-900 relative pt-24 pb-0 min-h-screen">
         <NavBar />
-        {/* Hero header with subtle photographic background */}
         <section className="relative w-full mb-12">
           <div className="absolute inset-0 overflow-hidden">
             <Image
@@ -45,7 +45,6 @@ export default function AboutPage() {
           <AboutCard />
         </section>
 
-        {/* Approach & Philosophy */}
         <section className="max-w-5xl mx-auto px-6 mt-16">
           <div className="grid md:grid-cols-2 gap-10">
             <div>
@@ -69,7 +68,27 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* Highlights / Stats */}
+        <section className="max-w-5xl mx-auto px-6 mt-16">
+          <h2 className="font-display text-3xl md:text-4xl font-semibold text-gray-900 mb-6">Why Work With Me</h2>
+          <div className="grid md:grid-cols-3 gap-6">
+            <div className="bg-surface rounded-2xl border border-[var(--border-subtle)] p-6 ring-1 ring-black/5 shadow-lg md:shadow-xl">
+              <FiAperture className="w-8 h-8 text-indigo-600" />
+              <h3 className="mt-4 font-display text-xl font-semibold text-gray-900">Editorial craft</h3>
+              <p className="mt-2 text-gray-700">Polished, timeless images with just enough direction to make you feel confident—never stiff.</p>
+            </div>
+            <div className="bg-surface rounded-2xl border border-[var(--border-subtle)] p-6 ring-1 ring-black/5 shadow-lg md:shadow-xl">
+              <FiSmile className="w-8 h-8 text-indigo-600" />
+              <h3 className="mt-4 font-display text-xl font-semibold text-gray-900">Comfort first</h3>
+              <p className="mt-2 text-gray-700">A calm, encouraging presence so you can be yourself—your best photos happen when you’re at ease.</p>
+            </div>
+            <div className="bg-surface rounded-2xl border border-[var(--border-subtle)] p-6 ring-1 ring-black/5 shadow-lg md:shadow-xl">
+              <FiShield className="w-8 h-8 text-indigo-600" />
+              <h3 className="mt-4 font-display text-xl font-semibold text-gray-900">Reliable & prepared</h3>
+              <p className="mt-2 text-gray-700">Clear timelines, backup gear, and a delivery plan you can count on—no drama, just great work.</p>
+            </div>
+          </div>
+        </section>
+
         <section className="max-w-5xl mx-auto px-6 mt-16">
           <div className="bg-surface rounded-2xl border border-[var(--border-subtle)] p-8 md:p-10">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
@@ -93,7 +112,6 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* Behind the Lens Collage */}
         <section className="max-w-5xl mx-auto px-6 mt-16">
           <h2 className="font-display text-3xl md:text-4xl font-semibold text-gray-900 mb-6">Behind the Lens</h2>
           <div className="grid md:grid-cols-3 gap-6">
@@ -111,7 +129,29 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* Call to Action */}
+        <section className="max-w-5xl mx-auto px-6 mt-16">
+          <h2 className="font-display text-3xl md:text-4xl font-semibold text-gray-900 mb-6">The Process</h2>
+          <div className="grid md:grid-cols-4 gap-6">
+            {[{
+              n: '01', t: 'Connect', d: 'Share your vision, date, and priorities so we can tailor the experience.'},
+              { n: '02', t: 'Plan', d: 'We scout light, build a simple shot plan, and align on expectations.'},
+              { n: '03', t: 'Shoot', d: 'Guided but natural—focusing on the real moments you want to remember.'},
+              { n: '04', t: 'Deliver', d: 'Thoughtfully edited images delivered on time, in formats you can use.'}
+            ].map(s => (
+              <div key={s.n} className="bg-surface rounded-2xl border border-[var(--border-subtle)] p-6 ring-1 ring-black/5 shadow-lg md:shadow-xl">
+                <div className="flex items-center gap-3">
+                  <div className="w-10 h-10 rounded-full bg-indigo-100 text-indigo-700 flex items-center justify-center font-semibold">{s.n}</div>
+                  <h3 className="font-display text-lg font-semibold text-gray-900">{s.t}</h3>
+                </div>
+                <p className="mt-3 text-gray-700">{s.d}</p>
+              </div>
+            ))}
+          </div>
+          <div className="mt-6 text-sm text-gray-600 flex items-center gap-2">
+            <FiClock className="w-4 h-4" /> Typical delivery: 2–4 weeks depending on project.
+          </div>
+        </section>
+
         <section className="max-w-5xl mx-auto px-6 mt-16">
           <div className="rounded-2xl bg-indigo-50 border border-indigo-100 p-8 md:p-10 text-center">
             <h3 className="font-display text-2xl md:text-3xl font-semibold text-gray-900 mb-2">Let’s tell your story</h3>

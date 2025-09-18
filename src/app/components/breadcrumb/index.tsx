@@ -3,7 +3,7 @@ import React from "react";
 
 interface Crumb {
   label: string;
-  href?: string; // if absent, treated as current page
+  href?: string;
 }
 
 interface BreadcrumbProps {
@@ -11,7 +11,7 @@ interface BreadcrumbProps {
   className?: string;
   separator?: React.ReactNode;
   center?: boolean;
-  invert?: boolean; // white / inverted color scheme for dark or photo backgrounds
+  invert?: boolean;
 }
 
 export default function Breadcrumb({ items, className = "", separator = "/", center = true, invert = false }: BreadcrumbProps) {
